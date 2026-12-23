@@ -1,0 +1,63 @@
+/* Page-specific components shared by the portfolio pages. */
+nav { gap: 30px; }
+nav a[aria-current="page"]::after { transform: scaleX(1); }
+.home-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+.page-link-card { min-height: 132px; display: flex; flex-direction: column; justify-content: space-between; padding: 16px; border: 1px solid var(--line); background: #fafbf8; transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease; }
+.page-link-card:hover { transform: translateY(-3px); border-color: #9ab67b; box-shadow: 0 10px 24px #1d272310; }
+.page-link-card .eyebrow { margin-bottom: 12px; font-size: 9px; }
+.page-link-card strong { font-size: 16px; }
+.page-link-card > span:last-child { color: var(--muted); font-size: 11px; }
+.page-link-card > span:last-child span { color: var(--ink); }
+.subpage-hero { padding-block: 94px 78px; }
+.subpage-hero .eyebrow { margin-bottom: 22px; }
+.subpage-hero h1 { margin-bottom: 22px; font-size: clamp(48px, 6vw, 72px); }
+.subpage-hero h1 span { color: #739c49; }
+.subpage-hero .intro { margin-bottom: 26px; }
+.timeline-section { padding-top: 76px; }
+.timeline { position: relative; display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.timeline::before { position: absolute; top: 4px; bottom: 20px; left: 205px; width: 1px; background: var(--line); content: ''; }
+.timeline-item { position: relative; display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 54px; padding: 0 0 64px; }
+.timeline-item::before { position: absolute; top: 2px; left: 200px; width: 11px; height: 11px; border: 2px solid var(--paper); border-radius: 50%; background: #8ebc50; box-shadow: 0 0 0 1px #8ebc50; content: ''; }
+.timeline-date { padding-top: 3px; color: var(--muted); font: 11px var(--mono); letter-spacing: .4px; }
+.timeline-content { padding-bottom: 8px; }
+.timeline-content .eyebrow { margin-bottom: 12px; font-size: 10px; }
+.timeline-content h2 { margin: 0 0 12px; font-size: 26px; letter-spacing: -1px; }
+.timeline-content h3 { margin: 0 0 12px; font-size: 15px; font-weight: 600; }
+.timeline-content h3 span { color: var(--muted); font-size: 13px; font-weight: 400; }
+.timeline-content ul { display: grid; gap: 8px; margin: 0 0 24px; padding-left: 18px; color: var(--muted); font-size: 14px; line-height: 1.75; }
+.skills { padding-top: 80px; }
+.skills .work-heading { margin-bottom: 30px; }
+.skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.skill-group { padding: 22px 24px; border-left: 2px solid #a8d875; background: #fafbf8; }
+.skill-group h3 { margin: 0 0 10px; font-size: 15px; }
+.skill-group p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.site-loader { display: none; }
+.loader-running .site-loader { position: fixed; z-index: 10; inset: 0; display: grid; align-content: center; justify-items: center; gap: 20px; background: var(--paper); animation: loader-exit .45s 1s ease forwards; }
+.site-loader[hidden] { display: none; }
+.loader-mark { font-size: 36px; font-weight: 700; letter-spacing: -2px; animation: loader-pulse .65s ease-in-out infinite alternate; }
+.loader-mark span { color: #78aa41; }
+.loader-track { width: 120px; height: 2px; overflow: hidden; background: var(--line); }
+.loader-track span { display: block; width: 100%; height: 100%; background: #8ebc50; transform: scaleX(.05); transform-origin: left; animation: loader-progress .9s ease-in-out forwards; }
+@keyframes loader-progress { to { transform: scaleX(1); } }
+@keyframes loader-pulse { to { opacity: .45; transform: translateY(-3px); } }
+@keyframes loader-exit { to { opacity: 0; visibility: hidden; } }
+@media (max-width: 900px) {
+  .timeline::before { left: 151px; }
+  .timeline-item { grid-template-columns: 128px minmax(0, 1fr); gap: 46px; }
+  .timeline-item::before { left: 146px; }
+}
+@media (max-width: 760px) {
+  nav { flex-wrap: wrap; justify-content: flex-end; gap: 10px 16px; padding-block: 14px; }
+  .site-header { height: auto; min-height: 72px; gap: 18px; }
+  .home-links, .skills-grid { grid-template-columns: 1fr; }
+  .subpage-hero { padding-block: 72px 58px; }
+  .timeline-section { padding-top: 52px; }
+  .timeline::before { left: 4px; }
+  .timeline-item { grid-template-columns: 1fr; gap: 14px; padding: 0 0 44px 28px; }
+  .timeline-item::before { left: 0; }
+  .timeline-date { font-size: 10px; }
+}
+@media (max-width: 420px) {
+  nav { gap: 9px 12px; }
+  nav a { font-size: 11px; }
+}
