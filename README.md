@@ -1,11 +1,12 @@
-# takshkothari.github.io
+# Portfolio boilerplate
 
-Personal portfolio website for Taksh Kothari.
+A responsive, static portfolio template for `takshkothari.github.io`.
 
-## Customize
+## Personalize it
 
-- Edit `index.html` to update the introduction, about section, project links, and contact links.
-- Edit `styles.css` to change colors, typography, and layout.
-- Replace the sample GitHub links with your preferred contact or project URLs.
+- Replace bracketed prompts in `index.html` with your name, role, introduction, about text, and project details.
+- Update the sample GitHub, project, and email links with your own URLs.
+- Change the initials in the header/footer and the `YN` decoration to match your name.
+- Edit `styles.css` to adjust the colors, typography, and layout.
 
-This is a static site with no build step or external JavaScript dependencies. GitHub Pages can serve it directly from the repository's `main` branch.
+The site has no build step or JavaScript dependencies. GitHub Pages can serve it from the `main` branch.
