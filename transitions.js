@@ -1,5 +1,14 @@
 const revealItems = document.querySelectorAll('[data-reveal]');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const siteLoader = document.querySelector('[data-site-loader]');
+
+if (siteLoader && !prefersReducedMotion) {
+  document.documentElement.classList.add('loader-running');
+  window.setTimeout(() => {
+    siteLoader.hidden = true;
+    document.documentElement.classList.remove('loader-running');
+  }, 1450);
+}
 
 if (revealItems.length > 0 && 'IntersectionObserver' in window && !prefersReducedMotion) {
   document.documentElement.classList.add('motion-ready');
