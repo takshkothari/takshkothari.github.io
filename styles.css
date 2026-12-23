@@ -69,7 +69,7 @@ h1 span, .contact h2 span { color: #739c49; }
 .project-copy { display: grid; gap: 8px; }
 .project-copy strong { font-size: 16px; font-weight: 600; }
 .project-copy span { color: var(--muted); font-size: 13px; line-height: 1.6; }
-.contact { min-height: 360px; position: relative; overflow: hidden; padding-block: 70px; background: var(--ink); color: white; }
+.contact { min-height: 360px; position: relative; overflow: hidden; padding: 70px 56px; background: var(--ink); color: white; }
 .contact .eyebrow, .contact .contact-decoration { color: #b2bdb5; }
 .contact h2 { position: relative; z-index: 1; margin-bottom: 26px; }
 .contact h2 span { color: var(--green); }
