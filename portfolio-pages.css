@@ -32,7 +32,7 @@ nav a[aria-current="page"]::after { transform: scaleX(1); }
 .skill-group h3 { margin: 0 0 10px; font-size: 15px; }
 .skill-group p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
 .site-loader { display: none; }
-.loader-running .site-loader { position: fixed; z-index: 10; inset: 0; display: grid; align-content: center; justify-items: center; gap: 20px; background: var(--paper); animation: loader-exit .45s 1s ease forwards; }
+.loader-running .site-loader { position: fixed; z-index: 10; inset: 0; display: grid; align-content: center; justify-items: center; gap: 20px; background: var(--paper); animation: loader-exit .4s 1.4s ease forwards; }
 .site-loader[hidden] { display: none; }
 .loader-mark { font-size: 36px; font-weight: 700; letter-spacing: -2px; animation: loader-pulse .65s ease-in-out infinite alternate; }
 .loader-mark span { color: #78aa41; }
@@ -60,4 +60,9 @@ nav a[aria-current="page"]::after { transform: scaleX(1); }
 @media (max-width: 420px) {
   nav { gap: 9px 12px; }
   nav a { font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loader-running .site-loader { animation: none; }
+  .loader-mark, .loader-track span { animation: none; }
+  .loader-track span { transform: scaleX(1); }
 }
