@@ -1,12 +1,17 @@
 # Taksh Kothari — Portfolio
 
-A responsive, static portfolio template for Taksh Kothari, with an attached resume PDF.
+A responsive, static portfolio site for Taksh Kothari, published with GitHub Pages from the `main` branch.
 
-## Personalize it
+## Pages
 
-- Replace bracketed prompts in `index.html` with your introduction, about text, and project details.
-- Update the sample GitHub, project, and email links with your own URLs.
-- Replace `resume.pdf` with an updated resume when needed.
-- Edit `styles.css` to adjust the colors, typography, and layout.
+- `index.html` — Animated landing, About preview, and Contact section.
+- `experience.html` — Professional experience timeline.
+- `projects.html` — Selected projects and technical skills.
 
-The site has no build step or JavaScript dependencies. GitHub Pages serves it from the `main` branch.
+## Customize
+
+- Edit the HTML pages to update content and links.
+- Replace `resume.pdf` when you have an updated resume.
+- Adjust shared colors, typography, layout, and motion in `styles.css`, `portfolio-pages.css`, and `transitions.js`.
+
+The site has no build step or runtime dependencies. The landing animation is skipped for reduced-motion preferences, and the page remains usable if JavaScript is unavailable.
