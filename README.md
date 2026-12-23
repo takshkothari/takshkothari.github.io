@@ -1,12 +1,12 @@
-# Portfolio boilerplate
+# Taksh Kothari — Portfolio
 
-A responsive, static portfolio template for `takshkothari.github.io`.
+A responsive, static portfolio template for Taksh Kothari, with an attached resume PDF.
 
 ## Personalize it
 
-- Replace bracketed prompts in `index.html` with your name, role, introduction, about text, and project details.
+- Replace bracketed prompts in `index.html` with your introduction, about text, and project details.
 - Update the sample GitHub, project, and email links with your own URLs.
-- Change the initials in the header/footer and the `YN` decoration to match your name.
+- Replace `resume.pdf` with an updated resume when needed.
 - Edit `styles.css` to adjust the colors, typography, and layout.
 
-The site has no build step or JavaScript dependencies. GitHub Pages can serve it from the `main` branch.
+The site has no build step or JavaScript dependencies. GitHub Pages serves it from the `main` branch.
