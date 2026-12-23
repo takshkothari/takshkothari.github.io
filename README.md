@@ -14,4 +14,4 @@ A responsive, static portfolio site for Taksh Kothari, published with GitHub Pag
 - Replace `resume.pdf` when you have an updated resume.
 - Adjust shared colors, typography, layout, and motion in `styles.css`, `portfolio-pages.css`, and `transitions.js`.
 
-The site has no build step or runtime dependencies. The landing animation is skipped for reduced-motion preferences, and the page remains usable if JavaScript is unavailable.
+The site has no build step or runtime dependencies. The landing shows a static intro for reduced-motion preferences, and the page remains usable if JavaScript is unavailable.
