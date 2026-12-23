@@ -22,6 +22,9 @@ a:focus-visible { outline: 3px solid #6c9e39; outline-offset: 5px; }
 .wordmark span { color: #78aa41; }
 nav { display: flex; align-items: center; gap: 38px; font-size: 13px; font-weight: 600; }
 nav a, .text-link { transition: color .2s ease; }
+nav a { position: relative; }
+nav a::after { position: absolute; right: 0; bottom: -6px; left: 0; height: 1px; background: #8ebc50; content: ''; transform: scaleX(0); transform-origin: left; transition: transform .22s ease; }
+nav a:hover::after { transform: scaleX(1); }
 nav a:hover, .text-link:hover { color: #5f8c31; }
 .nav-link span, .text-link span { display: inline-block; margin-left: 4px; transition: transform .2s ease; }
 .nav-link:hover span, .text-link:hover span { transform: translate(2px, -2px); }
@@ -82,6 +85,14 @@ h1 span, .contact h2 span { color: #739c49; }
 .site-footer p { margin: 0; color: var(--muted); font-size: 12px; }
 .site-footer .text-link { font-size: 12px; }
 
+.motion-ready [data-reveal] { opacity: 0; transform: translateY(20px); transition: opacity .65s ease, transform .65s cubic-bezier(.2,.7,.2,1); }
+.motion-ready [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+.motion-ready .project-card:nth-child(2) [data-reveal] { transition-delay: .08s; }
+.motion-ready .project-card:nth-child(3) [data-reveal] { transition-delay: .16s; }
+.motion-ready .project-card:nth-child(4) [data-reveal] { transition-delay: .24s; }
+.motion-ready .contact h2[data-reveal] { transition-delay: .1s; }
+.motion-ready .contact .button[data-reveal] { transition-delay: .2s; }
+
 @keyframes rise-in {
   from { opacity: 0; transform: translateY(14px); }
   to { opacity: 1; transform: translateY(0); }
@@ -134,4 +145,5 @@ h1 span, .contact h2 span { color: #739c49; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .motion-ready [data-reveal] { opacity: 1; transform: none; }
 }
